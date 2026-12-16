@@ -9,7 +9,7 @@ class Jwt {
  // En un proyecto real, debe guardarse en un archivo
  // de configuración seguro, como .env, y no directamente
  // dentro del código.
- private static $secreto = "clave-secreta-del-proyecto";
+ private static $secreto;
  // Convierte los datos a Base64 URL-safe.
  // Esta codificación permite utilizar los datos dentro
  // de una URL sin ciertos caracteres problemáticos.
